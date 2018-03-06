@@ -6,6 +6,9 @@ Steps.
 * pandoc -f odt -t gfm [original text].odt --wrap=none > y2.md
 * Correct minor conversion niggles such as the asterisk-ellipses and anchor span at the end of the document.
 * Upload converted text for review to [@TEXT](https://github.com/charlierobson/textgame/wiki/@-Text) page.
+* Text can be downloaded: curl https://raw.githubusercontent.com/wiki/charlierobson/textgame/@-Text.md >y.md
 * Run markdown through a parser to extract the section offsets and related metadata.
-* Compile images, music, text sections into WAD
+* Compile images, music, text
+***
+ sections into WAD
 * Just write a player
