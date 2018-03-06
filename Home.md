@@ -12,5 +12,6 @@ Steps.
 * remove utf-8 streams using:
   * cat y.md | iconv -t ASCII//TRANSLIT > y2.md
 * Run de-utf'd through a parser to extract the section offsets and related metadata.
+* exmeta.py takes the raw md and generates a file per chapter block
 * Compile images, music, text sections into WAD
 * Just write a player
