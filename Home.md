@@ -8,7 +8,7 @@ Steps.
 * Upload converted text for review to [@TEXT](https://github.com/charlierobson/textgame/wiki/@-Text) page.
 * Text can be downloaded: curl https://raw.githubusercontent.com/wiki/charlierobson/textgame/@-Text.md >y.md
 * Run markdown through a parser to extract the section offsets and related metadata.
-* Compile images, music, text
-***
- sections into WAD
+  * set(['\x93', '\x98', '\x99', '\x9c', '\x9d']) is the set of utf-8 chars used. 
+  * en-dash, left single quote, right single quote, left double quote, right double quote
+* Compile images, music, text sections into WAD
 * Just write a player
